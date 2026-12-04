@@ -1,7 +1,7 @@
 services:
   homepage:
     image: ghcr.io/gethomepage/homepage:latest
-    container_name: homepage1
+    container_name: homepage
     ports:
       - 3000:3000
     volumes:
@@ -11,4 +11,5 @@ services:
       HOMEPAGE_ALLOWED_HOSTS: ${HOMEPAGE_ALLOWED_HOSTS}
       HOMEPAGE_VAR_TAILSCALE_KEY: ${HOMEPAGE_VAR_TAILSCALE_KEY}
       HOMEPAGE_VAR_PROXMOX_KEY: ${HOMEPAGE_VAR_PROXMOX_KEY}
+      HOMEPAGE_VAR_OWM_KEY: ${HOMEPAGE_VAR_OWM_KEY}
     restart: unless-stopped
