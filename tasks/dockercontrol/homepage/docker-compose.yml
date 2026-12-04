@@ -1,11 +1,11 @@
 services:
   homepage:
     image: ghcr.io/gethomepage/homepage:latest
-    container_name: homepage1
+    container_name: homepage
     ports:
       - 3001:3000
     volumes:
-      - ${volume}
+      - ${DATA_VOLUME}
       - /var/run/docker.sock:/var/run/docker.sock:ro
     environment:
       HOMEPAGE_ALLOWED_HOSTS: ${HOMEPAGE_ALLOWED_HOSTS}
